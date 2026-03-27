@@ -33,8 +33,8 @@ Both models were trained on the `Churn_Modelling.csv` dataset, learning complex,
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/Hridesh14/your-repo-name.git](https://github.com/Hridesh14/your-repo-name.git)
-   cd your-repo-name
+   git clone [[https://github.com/Hridesh14/your-repo-name.git](https://github.com/Hridesh14/your-repo-name.git](https://github.com/Hridesh14/ANN-Salary-Prediction-Regression/edit/main/README.md))
+   cd ANN-Salary-Prediction-Regression
 Create and activate a virtual environment:
 
 Bash
