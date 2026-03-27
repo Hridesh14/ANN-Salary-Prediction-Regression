@@ -1,8 +1,4 @@
 # 🏦 Bank Customer Analytics: Churn & Salary Predictor (Streamlit Web App)
-
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://your-app-url.streamlit.app/) 
-*(Note: Replace the link above with your actual Streamlit deployment URL)*
-
 ## 📌 Project Overview
 This repository contains an end-to-end Machine Learning web application built with **Streamlit** and **TensorFlow/Keras**. It serves as an interactive dashboard that utilizes Artificial Neural Networks (ANNs) to perform two distinct predictive tasks based on bank customer data:
 1. **Customer Churn Prediction (Classification):** Identifies the probability of a customer leaving the bank.
